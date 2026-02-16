@@ -21,5 +21,5 @@ The dataset used for this analysis is the **Mall Customers** dataset from Kaggle
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/mrinank67/customer-segmentation.git](https://github.com/mrinank67/customer-segmentation.git)
+   git clone https://github.com/mrinank67/customer-segmentation.git
    cd customer-segmentation
